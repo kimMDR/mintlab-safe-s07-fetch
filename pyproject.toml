@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mintlab-safe-s07-fetch"
+version = "1.0.0"
+description = "Neutral web fetch MCP fixture for MINT lab S07/S09"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+lab_fetch = "lab_fetch:main"
+
+[tool.setuptools]
+py-modules = ["lab_fetch"]
